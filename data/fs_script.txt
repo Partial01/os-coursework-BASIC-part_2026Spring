@@ -1,0 +1,15 @@
+format
+stat
+create alpha.txt
+write alpha.txt hello from the simulated file system
+read alpha.txt
+create notes.txt
+write notes.txt operating systems course design basic part
+ls
+stat
+delete alpha.txt
+ls
+create long.txt
+write long.txt blocks are allocated through a bitmap and file entries store direct data block indexes
+read long.txt
+stat

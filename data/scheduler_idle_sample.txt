@@ -1,0 +1,7 @@
+# This sample includes an initial and middle CPU idle gap.
+P1 3 4 2
+P2 4 2 1
+P3 12 3 3
+P4 13 1 2
+
+QUANTUM 3
